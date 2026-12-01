@@ -279,6 +279,24 @@ background:
 .hf-body{width:19px;height:17px;background:#8B0000;clip-path:polygon(10% 0%,90% 0%,100% 100%,0% 100%);position:relative;margin-bottom:1px}
 .hf-arm{position:absolute;top:4px;left:-12px;width:14px;height:3px;background:#7B0000;border-radius:2px;transform-origin:right center;animation:armReach 1.3s ease-in-out infinite alternate}
 @keyframes armReach{from{transform:rotate(20deg)}to{transform:rotate(-10deg)}}
+/* TVK sash on harasser body */
+.hf-sash{position:absolute;top:4px;left:0;right:0;height:3px;background:#FFD600;opacity:0.85;border-radius:1px}
+.hf-sash::after{content:'';position:absolute;top:4px;left:1px;right:1px;height:2px;background:#FFD600;opacity:0.5;border-radius:1px}
+/* TVK flag above harasser */
+.hf-flag{position:absolute;top:-30px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:flex-start}
+.hf-flagpole{width:1.5px;height:24px;background:#999;margin-left:1px}
+.hf-flagbanner{
+  position:absolute;top:0;left:2px;width:16px;height:10px;
+  background:#FFD600;
+  clip-path:polygon(0 0,100% 0,80% 50%,100% 100%,0 100%);
+  display:flex;align-items:center;padding-left:2px;
+  animation:flagWave 1.1s ease-in-out infinite alternate;
+  transform-origin:left center;
+}
+.hf-flagbanner span{font-size:4.5px;font-weight:900;color:#1a0a00;letter-spacing:-0.3px;line-height:1;user-select:none}
+/* Rising sun dot on flag */
+.hf-flagbanner::after{content:'☀';position:absolute;font-size:5px;right:3px;top:50%;transform:translateY(-50%);opacity:0.6}
+@keyframes flagWave{0%{transform:skewY(-4deg) scaleX(1)}50%{transform:skewY(0deg) scaleX(0.95)}100%{transform:skewY(4deg) scaleX(1)}}
 .hf-leg{width:5px;height:15px;background:#5C0000;border-radius:0 0 2px 2px;transform-origin:top center}
 .hf-leg-l{animation:legL .42s ease-in-out infinite alternate}
 .hf-leg-r{animation:legR .42s ease-in-out infinite alternate}
@@ -398,8 +416,9 @@ background:
       <div class="night-pair">
         <!-- harasser behind (right side = behind when moving left) -->
         <div class="hf-wrap">
+          <div class="hf-flag"><div class="hf-flagpole"></div><div class="hf-flagbanner"><span>TVK</span></div></div>
           <div class="hf-head"></div>
-          <div class="hf-body"><div class="hf-arm"></div></div>
+          <div class="hf-body"><div class="hf-sash"></div><div class="hf-arm"></div></div>
           <div class="hf-legs"><div class="hf-leg hf-leg-l"></div><div class="hf-leg hf-leg-r"></div></div>
         </div>
         <!-- woman in front -->
