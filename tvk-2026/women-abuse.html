@@ -185,6 +185,135 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
 /* Candle glow pulse in dark mode */
 [data-theme="dark"] .stat-box.amber{animation:pulse-amber 3s ease-in-out infinite}
 @keyframes pulse-amber{0%,100%{box-shadow:none}50%{box-shadow:0 0 14px rgba(245,166,35,0.18)}}
+
+/* ══ STREET SCENE ══ */
+.ss-wrap{position:relative;overflow:hidden;height:170px;border-bottom:2px solid var(--border);cursor:default;flex-shrink:0}
+.ss-sky{position:absolute;inset:0;transition:background 1.3s}
+[data-theme="light"] .ss-sky{background:linear-gradient(180deg,#6EC6E8 0%,#B0E2F7 65%,#E5D3A0 100%)}
+[data-theme="dark"] .ss-sky{background:linear-gradient(180deg,#010108 0%,#060619 55%,#140606 100%)}
+.ss-sky::after{content:'';position:absolute;inset:0;opacity:0;transition:opacity 1.4s .6s;
+background:
+  radial-gradient(1.5px 1.5px at 8% 15%,#fff 100%,transparent 0),
+  radial-gradient(1px 1px at 20% 8%,rgba(255,255,230,.9) 100%,transparent 0),
+  radial-gradient(2px 2px at 33% 20%,rgba(255,255,220,.8) 100%,transparent 0),
+  radial-gradient(1px 1px at 47% 10%,#fff 100%,transparent 0),
+  radial-gradient(1.5px 1.5px at 61% 6%,rgba(255,255,230,.85) 100%,transparent 0),
+  radial-gradient(1px 1px at 73% 18%,rgba(255,255,220,.9) 100%,transparent 0),
+  radial-gradient(1.5px 1.5px at 85% 9%,#fff 100%,transparent 0),
+  radial-gradient(1px 1px at 15% 35%,rgba(255,255,220,.5) 100%,transparent 0),
+  radial-gradient(1px 1px at 52% 28%,rgba(255,255,220,.7) 100%,transparent 0),
+  radial-gradient(1px 1px at 93% 25%,rgba(255,255,220,.8) 100%,transparent 0)}
+[data-theme="dark"] .ss-sky::after{opacity:1}
+.ss-sun{position:absolute;right:11%;top:14%;width:36px;height:36px;border-radius:50%;
+  background:radial-gradient(circle at 38% 38%,#FFF9C4,#FFD600);
+  box-shadow:0 0 0 7px rgba(255,210,0,.14),0 0 28px 10px rgba(255,190,0,.2);
+  transition:opacity .9s,transform .9s;animation:sunPulse 4s ease-in-out infinite}
+@keyframes sunPulse{0%,100%{box-shadow:0 0 0 7px rgba(255,210,0,.14),0 0 28px 10px rgba(255,190,0,.2)}50%{box-shadow:0 0 0 10px rgba(255,210,0,.2),0 0 40px 14px rgba(255,190,0,.28)}}
+[data-theme="dark"] .ss-sun{opacity:0;transform:translateY(28px)}
+.ss-moon{position:absolute;right:11%;top:9%;width:26px;height:26px;border-radius:50%;
+  background:#E8E5B0;box-shadow:0 0 10px 4px rgba(230,225,155,.22),inset -5px -3px 0 rgba(195,190,120,.3);
+  opacity:0;transform:translateY(-18px);transition:opacity .9s .4s,transform .9s .4s}
+[data-theme="dark"] .ss-moon{opacity:1;transform:translateY(0)}
+.ss-cloud{position:absolute;background:rgba(255,255,255,.88);border-radius:50px;transition:opacity .9s;animation:cloudDrift linear infinite}
+.ss-cloud::before,.ss-cloud::after{content:'';position:absolute;background:rgba(255,255,255,.88);border-radius:50%}
+.sc1{width:66px;height:16px;top:16%;left:18%;animation-duration:28s}
+.sc1::before{width:28px;height:26px;top:-12px;left:10px}.sc1::after{width:20px;height:19px;top:-7px;left:36px}
+.sc2{width:44px;height:13px;top:30%;left:50%;animation-duration:38s;animation-delay:-16s}
+.sc2::before{width:20px;height:19px;top:-9px;left:7px}.sc2::after{width:16px;height:15px;top:-5px;left:23px}
+[data-theme="dark"] .ss-cloud{opacity:0}
+@keyframes cloudDrift{from{transform:translateX(0)}to{transform:translateX(-130vw)}}
+/* Buildings */
+.ss-bldgs{position:absolute;bottom:36px;left:0;right:0;height:110px;display:flex;align-items:flex-end;overflow:hidden;gap:3px;padding:0 15px}
+.ssb{position:relative;flex-shrink:0;transition:background .8s}
+[data-theme="light"] .ssb{background:#364a6b}[data-theme="dark"] .ssb{background:#0d0d1a}
+.ssw{position:absolute;width:5px;height:4px;border-radius:1px;background:rgba(60,60,90,.25);transition:background .7s,box-shadow .7s}
+[data-theme="dark"] .ssw.on{background:rgba(255,65,65,.5);box-shadow:0 0 5px rgba(255,65,65,.28)}
+[data-theme="dark"] .ssw.warm{background:rgba(255,145,45,.48);box-shadow:0 0 5px rgba(255,125,25,.24)}
+/* Road */
+.ss-road{position:absolute;bottom:0;left:0;right:0;height:37px;transition:background .8s}
+[data-theme="light"] .ss-road{background:linear-gradient(#9E9E9E,#757575)}[data-theme="dark"] .ss-road{background:linear-gradient(#111,#080808)}
+.ss-road::before{content:'';position:absolute;top:50%;left:0;right:0;height:2px;transform:translateY(-50%);
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 20px,transparent 20px 42px)}
+.ss-road::after{content:'';position:absolute;inset:0;opacity:0;transition:opacity .8s;
+  background:linear-gradient(90deg,transparent 0%,rgba(229,57,53,.06) 30%,rgba(229,57,53,.1) 50%,rgba(229,57,53,.06) 70%,transparent 100%)}
+[data-theme="dark"] .ss-road::after{opacity:1}
+/* Streetlights */
+.ss-sl{position:absolute;bottom:36px;width:22px}
+.slp{width:3px;height:50px;background:#666;margin:0 auto;border-radius:1px;transition:background .5s}
+[data-theme="light"] .slp{background:#999}
+.sla{position:absolute;top:3px;right:3px;width:14px;height:3px;background:#666;border-radius:2px;transition:background .5s}
+[data-theme="light"] .sla{background:#999}
+.slb{position:absolute;top:0;right:1px;width:9px;height:6px;border-radius:2px 2px 4px 4px;background:#333;transition:background .4s,box-shadow .4s}
+[data-theme="dark"] .slb{background:#FFD54F;box-shadow:0 0 7px 3px rgba(255,170,0,.55),0 0 20px 8px rgba(255,110,0,.18);animation:lflick .08s step-end 4}
+@keyframes lflick{0%,100%{opacity:1}50%{opacity:0}}
+.slg{position:absolute;top:5px;right:-7px;width:24px;height:28px;clip-path:polygon(37% 0%,63% 0%,100% 100%,0% 100%);transition:background .5s}
+[data-theme="dark"] .slg{background:linear-gradient(rgba(255,150,0,.14),transparent)}
+.slr{position:absolute;bottom:-36px;left:50%;transform:translateX(-50%);width:38px;height:36px;border-radius:50%;transition:background .5s}
+[data-theme="dark"] .slr{background:radial-gradient(ellipse at top,rgba(255,120,0,.1) 0%,transparent 70%)}
+/* Characters */
+.ss-chars{position:absolute;bottom:37px;left:0;right:0;height:60px;pointer-events:none;overflow:visible}
+.day-figures,.night-figures{position:absolute;inset:0;pointer-events:none;transition:opacity .8s}
+.night-figures{opacity:0}
+[data-theme="dark"] .day-figures{opacity:0}[data-theme="dark"] .night-figures{opacity:1}
+/* Figure base */
+.fig-wrap{position:absolute;bottom:0;display:flex;flex-direction:column;align-items:center}
+.fig-head{border-radius:50%;margin-bottom:1px;flex-shrink:0}
+.fig-body{border-radius:1px 1px 0 0;flex-shrink:0;position:relative}
+.fig-legs{display:flex;gap:2px}
+.fig-leg{border-radius:0 0 2px 2px;transform-origin:top center}
+/* Day woman */
+.fw .fig-head{width:11px;height:11px;background:#E8A0BF}
+.fw .fig-body{width:14px;height:14px;background:#E8A0BF;clip-path:polygon(15% 0%,85% 0%,100% 100%,0% 100%)}
+.fw .fig-leg{width:4px;height:13px;background:#C0608A}
+.fw .fig-leg-l{animation:legL .55s ease-in-out infinite alternate}
+.fw .fig-leg-r{animation:legR .55s ease-in-out infinite alternate}
+/* Night woman */
+.nw .fig-head{width:11px;height:11px;background:#E0E0D8}
+.nw .fig-body{width:13px;height:13px;background:#E0E0D8;clip-path:polygon(15% 0%,85% 0%,100% 100%,0% 100%)}
+.nw .fig-leg{width:4px;height:13px;background:#aaa}
+.nw .fig-leg-l{animation:legL .44s ease-in-out infinite alternate}
+.nw .fig-leg-r{animation:legR .44s ease-in-out infinite alternate}
+/* Harasser */
+.hf-wrap{display:flex;flex-direction:column;align-items:center;position:relative;flex-shrink:0}
+.hf-head{width:15px;height:15px;border-radius:50%;background:#8B0000;margin-bottom:1px}
+.hf-body{width:19px;height:17px;background:#8B0000;clip-path:polygon(10% 0%,90% 0%,100% 100%,0% 100%);position:relative;margin-bottom:1px}
+.hf-arm{position:absolute;top:4px;left:-12px;width:14px;height:3px;background:#7B0000;border-radius:2px;transform-origin:right center;animation:armReach 1.3s ease-in-out infinite alternate}
+@keyframes armReach{from{transform:rotate(20deg)}to{transform:rotate(-10deg)}}
+.hf-leg{width:5px;height:15px;background:#5C0000;border-radius:0 0 2px 2px;transform-origin:top center}
+.hf-leg-l{animation:legL .42s ease-in-out infinite alternate}
+.hf-leg-r{animation:legR .42s ease-in-out infinite alternate}
+.hf-legs{display:flex;gap:2px}
+/* Warning icon above night woman */
+.nw-alert{position:absolute;top:-16px;left:50%;transform:translateX(-50%);font-size:12px;animation:alertBob .8s ease-in-out infinite alternate}
+@keyframes alertBob{from{transform:translateX(-50%) translateY(0)}to{transform:translateX(-50%) translateY(-3px)}}
+/* Night pair wrapper */
+.night-pair{position:absolute;bottom:0;display:flex;align-items:flex-end;gap:6px;animation:nightPairWalk 13s linear infinite}
+/* Walking keyframes */
+@keyframes legL{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+@keyframes legR{from{transform:rotate(18deg)}to{transform:rotate(-18deg)}}
+@keyframes walk1{0%{left:102%}100%{left:-8%}}
+@keyframes walk2{0%{left:-4%}100%{left:103%}}
+@keyframes walk3{0%{left:108%}100%{left:-5%}}
+@keyframes nightPairWalk{0%{left:106%}100%{left:-22%}}
+@keyframes charBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+/* Danger overlay */
+.ss-danger{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .6s;
+  background:radial-gradient(ellipse at 50% 70%,rgba(229,57,53,.12) 0%,transparent 65%)}
+[data-theme="dark"] .ss-danger{opacity:1;animation:dpulse 2.8s ease-in-out infinite}
+@keyframes dpulse{0%,100%{opacity:.4}50%{opacity:1}}
+/* Caption */
+.ss-caption{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.52);
+  padding:3px 1rem;display:flex;justify-content:space-between;align-items:center;font-size:.63rem;font-weight:600;transition:background .5s}
+[data-theme="light"] .ss-caption{background:rgba(0,0,0,.28)}
+.ssd{color:#C8E6C9;transition:opacity .6s}
+.ssn{color:var(--red-soft);opacity:0;transition:opacity .6s}
+[data-theme="dark"] .ssd{opacity:0}[data-theme="dark"] .ssn{opacity:1}
+.ssn-blink{animation:sblink 1.6s ease-in-out infinite}
+@keyframes sblink{0%,100%{opacity:1}50%{opacity:.35}}
+/* Flash overlay */
+.scene-flash-el{position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:0}
+.scene-flash-el.go{animation:sceneFlash .6s ease-out forwards}
+@keyframes sceneFlash{0%{opacity:.4}100%{opacity:0}}
 </style>
 </head>
 <body>
@@ -220,8 +349,82 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   </div>
 </nav>
 
-<header class="alert-hero">
-  <h1>TVK Cadres &amp; <span>Women's Safety</span><br>Reported Allegations — 2026</h1>
+<!-- STREET SCENE: Day / Night interactive -->
+<div class="ss-wrap" id="street-scene" aria-hidden="true" role="presentation">
+  <div class="ss-sky"></div>
+  <div class="ss-sun"></div>
+  <div class="ss-moon"></div>
+  <div class="ss-cloud sc1"></div>
+  <div class="ss-cloud sc2"></div>
+  <!-- Buildings skyline -->
+  <div class="ss-bldgs">
+    <div class="ssb" style="width:48px;height:88px"><div class="ssw on" style="top:12px;left:8px"></div><div class="ssw warm" style="top:12px;left:20px"></div><div class="ssw on" style="top:26px;left:8px"></div><div class="ssw" style="top:26px;left:20px"></div><div class="ssw warm" style="top:40px;left:8px"></div><div class="ssw on" style="top:40px;left:20px"></div><div class="ssw" style="top:54px;left:8px"></div><div class="ssw on" style="top:54px;left:20px"></div></div>
+    <div class="ssb" style="width:33px;height:62px"><div class="ssw on" style="top:10px;left:7px"></div><div class="ssw warm" style="top:10px;left:17px"></div><div class="ssw" style="top:24px;left:7px"></div><div class="ssw on" style="top:24px;left:17px"></div><div class="ssw warm" style="top:38px;left:7px"></div></div>
+    <div class="ssb" style="width:68px;height:46px"><div class="ssw warm" style="top:9px;left:8px"></div><div class="ssw on" style="top:9px;left:20px"></div><div class="ssw" style="top:9px;left:32px"></div><div class="ssw on" style="top:9px;left:44px"></div><div class="ssw warm" style="top:22px;left:8px"></div><div class="ssw on" style="top:22px;left:32px"></div></div>
+    <div class="ssb" style="width:38px;height:98px"><div class="ssw on" style="top:10px;left:7px"></div><div class="ssw warm" style="top:10px;left:19px"></div><div class="ssw" style="top:24px;left:7px"></div><div class="ssw on" style="top:24px;left:19px"></div><div class="ssw warm" style="top:38px;left:7px"></div><div class="ssw on" style="top:38px;left:19px"></div><div class="ssw" style="top:52px;left:7px"></div><div class="ssw warm" style="top:52px;left:19px"></div><div class="ssw on" style="top:66px;left:7px"></div></div>
+    <div class="ssb" style="width:54px;height:72px"><div class="ssw on" style="top:11px;left:9px"></div><div class="ssw warm" style="top:11px;left:21px"></div><div class="ssw" style="top:11px;left:33px"></div><div class="ssw on" style="top:25px;left:9px"></div><div class="ssw" style="top:25px;left:21px"></div><div class="ssw warm" style="top:25px;left:33px"></div><div class="ssw on" style="top:39px;left:9px"></div></div>
+    <div class="ssb" style="width:28px;height:56px"><div class="ssw warm" style="top:9px;left:5px"></div><div class="ssw on" style="top:9px;left:16px"></div><div class="ssw on" style="top:23px;left:5px"></div><div class="ssw" style="top:23px;left:16px"></div></div>
+    <div class="ssb" style="width:60px;height:50px"><div class="ssw on" style="top:9px;left:7px"></div><div class="ssw warm" style="top:9px;left:19px"></div><div class="ssw" style="top:9px;left:31px"></div><div class="ssw on" style="top:9px;left:43px"></div><div class="ssw warm" style="top:22px;left:19px"></div></div>
+    <div class="ssb" style="width:44px;height:82px"><div class="ssw warm" style="top:10px;left:7px"></div><div class="ssw on" style="top:10px;left:19px"></div><div class="ssw" style="top:24px;left:7px"></div><div class="ssw on" style="top:24px;left:19px"></div><div class="ssw warm" style="top:38px;left:7px"></div><div class="ssw" style="top:38px;left:19px"></div><div class="ssw on" style="top:52px;left:7px"></div></div>
+    <div class="ssb" style="width:62px;height:48px"><div class="ssw on" style="top:9px;left:8px"></div><div class="ssw" style="top:9px;left:20px"></div><div class="ssw warm" style="top:9px;left:32px"></div><div class="ssw on" style="top:9px;left:44px"></div></div>
+    <div class="ssb" style="width:35px;height:66px"><div class="ssw on" style="top:10px;left:6px"></div><div class="ssw warm" style="top:10px;left:18px"></div><div class="ssw" style="top:24px;left:6px"></div><div class="ssw on" style="top:24px;left:18px"></div><div class="ssw warm" style="top:38px;left:6px"></div></div>
+    <div class="ssb" style="width:48px;height:56px"><div class="ssw warm" style="top:9px;left:7px"></div><div class="ssw on" style="top:9px;left:19px"></div><div class="ssw" style="top:9px;left:31px"></div><div class="ssw on" style="top:23px;left:7px"></div><div class="ssw warm" style="top:23px;left:19px"></div><div class="ssw on" style="top:23px;left:31px"></div></div>
+    <div class="ssb" style="width:38px;height:76px"><div class="ssw on" style="top:10px;left:7px"></div><div class="ssw" style="top:10px;left:19px"></div><div class="ssw warm" style="top:24px;left:7px"></div><div class="ssw on" style="top:24px;left:19px"></div><div class="ssw" style="top:38px;left:7px"></div><div class="ssw on" style="top:38px;left:19px"></div></div>
+  </div>
+  <div class="ss-road"></div>
+  <!-- Streetlights -->
+  <div class="ss-sl" style="left:20%"><div class="slp"></div><div class="sla"></div><div class="slb"></div><div class="slg"></div><div class="slr"></div></div>
+  <div class="ss-sl" style="left:50%"><div class="slp"></div><div class="sla"></div><div class="slb"></div><div class="slg"></div><div class="slr"></div></div>
+  <div class="ss-sl" style="left:78%"><div class="slp"></div><div class="sla"></div><div class="slb"></div><div class="slg"></div><div class="slr"></div></div>
+  <!-- Characters -->
+  <div class="ss-chars">
+    <!-- DAY: safe women walking -->
+    <div class="day-figures">
+      <div class="fig-wrap fw" style="animation:walk1 17s linear infinite,charBob .6s ease-in-out infinite">
+        <div class="fig-head"></div><div class="fig-body"></div>
+        <div class="fig-legs"><div class="fig-leg fig-leg-l"></div><div class="fig-leg fig-leg-r"></div></div>
+      </div>
+      <div class="fig-wrap fw" style="animation:walk2 23s linear 5s infinite,charBob .5s ease-in-out infinite">
+        <div class="fig-head"></div><div class="fig-body"></div>
+        <div class="fig-legs"><div class="fig-leg fig-leg-l"></div><div class="fig-leg fig-leg-r"></div></div>
+      </div>
+      <div class="fig-wrap fw" style="animation:walk1 13s linear 9s infinite,charBob .65s ease-in-out infinite">
+        <div class="fig-head"></div><div class="fig-body"></div>
+        <div class="fig-legs"><div class="fig-leg fig-leg-l"></div><div class="fig-leg fig-leg-r"></div></div>
+      </div>
+    </div>
+    <!-- NIGHT: woman being followed by harasser -->
+    <div class="night-figures">
+      <div class="night-pair">
+        <!-- harasser behind (right side = behind when moving left) -->
+        <div class="hf-wrap">
+          <div class="hf-head"></div>
+          <div class="hf-body"><div class="hf-arm"></div></div>
+          <div class="hf-legs"><div class="hf-leg hf-leg-l"></div><div class="hf-leg hf-leg-r"></div></div>
+        </div>
+        <!-- woman in front -->
+        <div class="fig-wrap nw" style="position:relative">
+          <div class="nw-alert">⚠</div>
+          <div class="fig-head"></div><div class="fig-body"></div>
+          <div class="fig-legs"><div class="fig-leg fig-leg-l"></div><div class="fig-leg fig-leg-r"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ss-danger"></div>
+  <div class="ss-caption">
+    <span class="ssd">🌤 Day — Women deserve safe public spaces</span>
+    <span class="ssn"><span class="ssn-blink">🚨</span> Night — TVK cadres have multiple reported abuse cases · Click 🕯️ to switch</span>
+  </div>
+</div>
+<div class="scene-flash-el" id="scene-flash"></div>
+
+<header class="alert-hero" style="position:relative">
+  <!-- Vijay / TVK logo watermark blended into hero -->
+  <div style="position:absolute;right:0;top:0;bottom:0;width:clamp(140px,30%,280px);overflow:hidden;pointer-events:none;z-index:0;opacity:0.07;background:url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Vijay_at_the_trailer_launch_of_Beast_%28cropped%29.jpg/220px-Vijay_at_the_trailer_launch_of_Beast_%28cropped%29.jpg') center/cover no-repeat;filter:grayscale(100%) contrast(1.2)"></div>
+  <!-- TVK flag/logo text mark -->
+  <div style="position:absolute;right:1.5rem;top:1.2rem;font-size:clamp(2.5rem,6vw,4.5rem);font-weight:900;color:var(--red);opacity:0.06;user-select:none;pointer-events:none;z-index:0;letter-spacing:-2px;line-height:1">TVK</div>
+  <h1 style="position:relative;z-index:1">TVK Cadres &amp; <span>Women's Safety</span><br>Reported Allegations — 2026</h1>
   <p>A tracker of reported cases of sexual harassment, assault and abuse involving Tamilaga Vettri Kazhagam (TVK) party members, functionaries and elected representatives since the party came to power in Tamil Nadu in May 2026. Includes FIR dates, complainant names, incident dates, and legal sections.</p>
 
   <div class="stats-row" role="list">
@@ -299,7 +502,7 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
       </div>
       <div class="viz-tl-node" role="listitem">
         <div class="viz-dot"></div>
-        <div class="viz-date">Nov 2026</div>
+        <div class="viz-date">Nov 1–22</div>
         <div class="viz-event">Coimbatore: TVK union secretary Karuppusamy booked</div>
       </div>
       <div class="viz-tl-node" role="listitem">
@@ -558,10 +761,27 @@ document.querySelectorAll('.prog-wrap').forEach(el=>progObs.observe(el));
 function toggleTheme(){
   const html=document.documentElement;
   const isDark=html.dataset.theme==='dark';
-  html.dataset.theme=isDark?'light':'dark';
+  const newTheme=isDark?'light':'dark';
+  // Flash transition overlay
+  const f=document.getElementById('scene-flash');
+  if(f){
+    f.style.background=isDark?'rgba(255,249,245,0.45)':'rgba(5,5,10,0.55)';
+    f.classList.remove('go');
+    void f.offsetWidth; // reflow
+    f.classList.add('go');
+    setTimeout(()=>f.classList.remove('go'),700);
+  }
+  html.dataset.theme=newTheme;
   document.getElementById('candle-icon').textContent=isDark?'☀️':'🕯️';
   document.getElementById('theme-label').textContent=isDark?'Day':'Night';
-  localStorage.setItem('cvk-theme',html.dataset.theme);
+  localStorage.setItem('cvk-theme',newTheme);
+  // Re-trigger streetlight flicker animation
+  document.querySelectorAll('.slb').forEach(el=>{
+    el.style.animation='none';
+    void el.offsetWidth;
+    if(newTheme==='dark') el.style.animation='lflick .08s step-end 4';
+    else el.style.animation='none';
+  });
 }
 // Restore saved theme
 (function(){
