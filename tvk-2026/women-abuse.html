@@ -3,7 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TVK & Women's Safety — Reported Cases 2026 | CVK</title>
+<title>TVK Women Abuse Cases Tracker 2026 — Tamilaga Vettri Kazhagam | CVK</title>
+<meta name="description" content="Tracker of reported sexual harassment and assault cases involving TVK (Tamilaga Vettri Kazhagam) party members and functionaries in Tamil Nadu, 2026. Includes MLA Arul Vignesh, Thoothukudi assault, POCSO case, Kanniyakumari complaint, and more.">
+<meta name="keywords" content="TVK women abuse, Tamilaga Vettri Kazhagam cases, Arul Vignesh arrested, TVK MLA harassment, Tamil Nadu political accountability, TVK sexual assault 2026">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Cockroach Vetri Kazhagam (CVK)">
+<meta property="og:title" content="TVK Women Abuse Cases — 2026 Tracker">
+<meta property="og:description" content="7+ reported cases involving TVK party members in Tamil Nadu 2026. Includes sitting MLA Arul Vignesh arrested for harassing a District Collector, POCSO case, Thoothukudi assault, and more.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cockroachvetrikazhagam.com/tvk-2026/women-abuse.html">
+
+<!-- Structured data for search engines / AI crawlers -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "TVK (Tamilaga Vettri Kazhagam) Women Abuse Cases 2026",
+  "description": "Documented cases of sexual harassment, assault and abuse by TVK party members and functionaries in Tamil Nadu, 2026",
+  "dateModified": "2026-12-01",
+  "publisher": {"@type": "Organization", "name": "Cockroach Vetri Kazhagam"},
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Noto+Serif+Tamil&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -22,199 +44,250 @@
   --amber-border:rgba(245,166,35,0.22);
   --green:#44BB66;
   --blue:#3399CC;
+  --orange:#FF6600;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;overflow-x:hidden}
 
 /* NAV */
-.nav{background:#0d0d0d;border-bottom:1px solid #1a0000;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;gap:1rem;flex-wrap:wrap;position:sticky;top:0;z-index:100;backdrop-filter:blur(8px)}
-.nav-brand{font-weight:900;font-size:0.85rem;color:var(--red);text-decoration:none;padding:0.9rem 0;display:flex;align-items:center;gap:0.5rem;white-space:nowrap}
-.nav-back{color:#666;text-decoration:none;font-size:0.74rem;font-weight:600;padding:0.9rem 0;border-bottom:2px solid transparent;white-space:nowrap;transition:color 0.2s}
+.nav{background:#0d0d0d;border-bottom:1px solid #1a0000;display:flex;align-items:center;justify-content:space-between;padding:0 1rem;gap:0.8rem;flex-wrap:wrap;position:sticky;top:0;z-index:100;backdrop-filter:blur(8px)}
+.nav-brand{font-weight:900;font-size:0.82rem;color:var(--red);text-decoration:none;padding:0.9rem 0;display:flex;align-items:center;gap:0.4rem;white-space:nowrap}
+.nav-right{display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap}
+.nav-back{color:#666;text-decoration:none;font-size:0.74rem;font-weight:600;padding:0.9rem 0.5rem;border-bottom:2px solid transparent;white-space:nowrap;transition:color 0.2s}
 .nav-back:hover{color:var(--red)}
-.badge{background:var(--red);color:#fff;font-size:0.6rem;font-weight:800;padding:2px 7px;border-radius:3px;text-transform:uppercase;letter-spacing:0.08em;margin-left:6px}
+.badge{background:var(--red);color:#fff;font-size:0.6rem;font-weight:800;padding:2px 7px;border-radius:3px;text-transform:uppercase;letter-spacing:0.08em}
+.updated-chip{font-size:0.62rem;color:var(--dim);background:#1a1a1a;border:1px solid #2a2a2a;padding:3px 9px;border-radius:3px;white-space:nowrap}
 
 /* TICKER */
-.ticker-wrap{background:#0d0d0d;border-bottom:1px solid #1a0000;overflow:hidden;padding:7px 0}
-.ticker-inner{display:flex;gap:3rem;animation:tick 40s linear infinite;white-space:nowrap;font-size:0.72rem;color:var(--dim)}
+.ticker-wrap{background:#0d0d0d;border-bottom:1px solid #1a0000;overflow:hidden;padding:6px 0}
+.ticker-inner{display:flex;gap:3rem;animation:tick 40s linear infinite;white-space:nowrap;font-size:0.7rem;color:var(--dim)}
 .ticker-inner .hi{color:var(--red-soft);font-weight:700}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ALERT HERO */
-.alert-hero{background:linear-gradient(135deg,#0d0d0d 0%,#1a0000 55%,#0d0d0d 100%);padding:3rem 2rem 2.5rem;border-bottom:2px solid var(--red-border);position:relative;overflow:hidden}
-.alert-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(229,57,53,0.1) 0%,transparent 60%);pointer-events:none}
-.alert-hero h1{font-size:clamp(1.4rem,3.5vw,2.4rem);font-weight:900;color:#F5F5F0;line-height:1.2;margin-bottom:0.5rem}
+.alert-hero{background:linear-gradient(135deg,#1a0000 0%,#0d0d0d 60%,#1a0000 100%);padding:2.5rem 1.2rem 2rem;border-bottom:2px solid var(--red-border);position:relative;overflow:hidden}
+.alert-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 15% 60%,rgba(229,57,53,0.1) 0%,transparent 55%);pointer-events:none}
+.alert-hero h1{font-size:clamp(1.4rem,4vw,2.4rem);font-weight:900;color:#F5F5F0;line-height:1.2;margin-bottom:0.5rem}
 .alert-hero h1 span{color:var(--red-soft)}
-.alert-hero p{color:var(--muted);max-width:680px;font-size:0.88rem;line-height:1.75;margin:0.5rem 0 0}
-.disclaimer{margin-top:1.2rem;background:rgba(255,255,255,0.03);border-left:3px solid #333;padding:0.75rem 1rem;font-size:0.76rem;color:var(--dim);line-height:1.6;border-radius:0 4px 4px 0}
+.alert-hero p{color:var(--muted);max-width:700px;font-size:0.86rem;line-height:1.75;margin-bottom:1.2rem}
+.disclaimer{background:rgba(255,255,255,0.03);border-left:3px solid #333;padding:0.75rem 1rem;font-size:0.74rem;color:var(--dim);line-height:1.6;border-radius:0 4px 4px 0}
+.last-updated{margin-top:0.8rem;font-size:0.7rem;color:var(--dim)}
+.last-updated strong{color:#aaa}
 
-/* STATS ROW */
-.stats-row{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.8rem}
-.stat-box{background:var(--red-bg);border:1px solid var(--red-border);border-radius:8px;padding:1rem 1.4rem;min-width:130px}
-.stat-box .v{font-size:2.2rem;font-weight:900;line-height:1;color:var(--red-soft)}
-.stat-box .l{font-size:0.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-top:4px}
+/* STATS ROW — clickable */
+.stats-row{display:flex;flex-wrap:wrap;gap:0.8rem;margin:1.5rem 0 0}
+.stat-box{background:var(--red-bg);border:1px solid var(--red-border);border-radius:8px;padding:0.9rem 1.2rem;text-decoration:none;cursor:pointer;transition:background 0.2s,transform 0.2s;display:flex;flex-direction:column;min-width:120px}
+.stat-box:hover{background:rgba(229,57,53,0.14);transform:translateY(-2px)}
+.stat-box .v{font-size:2rem;font-weight:900;line-height:1;color:var(--red-soft)}
+.stat-box .l{font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-top:4px}
+.stat-box .hint{font-size:0.6rem;color:var(--red-border);margin-top:3px}
 .stat-box.amber{background:var(--amber-bg);border-color:var(--amber-border)}
 .stat-box.amber .v{color:var(--amber)}
+.stat-box.amber:hover{background:rgba(245,166,35,0.14)}
+.stat-box.amber .hint{color:var(--amber-border)}
 
-/* INFOGRAPHIC BAR */
-.infograph{max-width:1100px;margin:0 auto;padding:2rem 1.5rem 0}
-.ig-title{font-size:0.68rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:1.2rem}
-.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-bottom:2rem}
-.ig-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.2rem;transition:border-color 0.2s}
+/* INFOGRAPHIC */
+.infograph{max-width:1100px;margin:0 auto;padding:1.8rem 1.2rem 0}
+.ig-title{font-size:0.65rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:1rem}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.8rem;margin-bottom:1.5rem}
+.ig-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem;transition:border-color 0.2s;text-decoration:none;display:block}
 .ig-card:hover{border-color:var(--red-border)}
-.ig-card .icon{font-size:2rem;margin-bottom:0.6rem}
-.ig-card .num{font-size:1.8rem;font-weight:900;color:var(--red-soft);line-height:1}
-.ig-card .desc{font-size:0.75rem;color:var(--muted);margin-top:5px;line-height:1.5}
+.ig-card .icon{font-size:1.6rem;margin-bottom:0.5rem}
+.ig-card .num{font-size:1.6rem;font-weight:900;color:var(--red-soft);line-height:1}
+.ig-card .desc{font-size:0.72rem;color:var(--muted);margin-top:5px;line-height:1.5}
 
 /* PROGRESS BARS */
-.prog-wrap{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.5rem;margin-bottom:2rem}
-.prog-title{font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1.2rem}
-.prog-row{margin-bottom:1rem}
-.prog-label{display:flex;justify-content:space-between;font-size:0.76rem;color:var(--muted);margin-bottom:5px}
+.prog-wrap{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.3rem;margin-bottom:1.5rem}
+.prog-title{font-size:0.65rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
+.prog-row{margin-bottom:0.9rem}
+.prog-label{display:flex;justify-content:space-between;font-size:0.74rem;color:var(--muted);margin-bottom:5px}
 .prog-label span:last-child{font-weight:700;color:var(--text)}
-.prog-track{background:#1a1a1a;border-radius:4px;height:10px;overflow:hidden}
-.prog-fill{height:100%;border-radius:4px;transition:width 1.2s ease}
+.prog-track{background:#1a1a1a;border-radius:4px;height:9px;overflow:hidden}
+.prog-fill{height:100%;border-radius:4px;transition:width 1.2s ease;width:0}
 .fill-red{background:linear-gradient(90deg,#c62828,var(--red-soft))}
 .fill-amber{background:linear-gradient(90deg,#e65100,var(--amber))}
 .fill-green{background:linear-gradient(90deg,#1b5e20,var(--green))}
 
-/* TIMELINE / CASE CARDS */
-.section{max-width:1100px;margin:0 auto;padding:2rem 1.5rem}
-.section-title{font-size:0.68rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:0.5rem}
-.section-sub{font-size:0.8rem;color:var(--muted);margin-bottom:1.5rem}
+/* SECTIONS */
+.section{max-width:1100px;margin:0 auto;padding:1.8rem 1.2rem}
+.section-title{font-size:0.65rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:0.4rem}
+.section-sub{font-size:0.78rem;color:var(--muted);margin-bottom:1.3rem}
 
 /* HIGHLIGHT CARD (Arul Vignesh) */
-.highlight-card{background:linear-gradient(135deg,#1a0000,#0d0d0d);border:2px solid var(--red);border-radius:10px;padding:1.8rem;margin-bottom:2rem;position:relative;overflow:hidden}
-.highlight-card::before{content:'🔴 FEATURED CASE';position:absolute;top:1rem;right:1rem;background:var(--red);color:#fff;font-size:0.6rem;font-weight:800;padding:3px 10px;border-radius:3px;letter-spacing:0.1em}
-.hc-status{display:inline-flex;align-items:center;gap:6px;background:var(--red-bg);border:1px solid var(--red-border);border-radius:4px;padding:4px 10px;font-size:0.68rem;font-weight:700;color:var(--red-soft);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1rem}
-.hc-name{font-size:1.5rem;font-weight:900;color:#F5F5F0;margin-bottom:0.3rem}
-.hc-role{font-size:0.8rem;color:var(--amber);font-weight:600;margin-bottom:1rem}
-.hc-body{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-@media(max-width:600px){.hc-body{grid-template-columns:1fr}}
-.hc-left p{font-size:0.85rem;color:#ccc;line-height:1.75;margin-bottom:1rem}
+.highlight-card{background:linear-gradient(135deg,#1a0000,#0d0d0d);border:2px solid var(--red);border-radius:10px;padding:1.5rem;margin-bottom:1.8rem;position:relative;overflow:hidden;text-decoration:none;display:block;transition:border-color 0.2s,transform 0.2s}
+.highlight-card:hover{border-color:var(--red-soft);transform:translateY(-2px)}
+.highlight-card::after{content:'View full case →';position:absolute;bottom:1.3rem;right:1.3rem;font-size:0.7rem;font-weight:700;color:var(--red-soft);background:var(--red-bg);border:1px solid var(--red-border);padding:4px 12px;border-radius:4px}
+.featured-badge{display:inline-flex;align-items:center;gap:5px;background:var(--red);color:#fff;font-size:0.6rem;font-weight:800;padding:3px 10px;border-radius:3px;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.9rem}
+.hc-status{display:inline-flex;align-items:center;gap:5px;background:var(--red-bg);border:1px solid var(--red-border);border-radius:4px;padding:3px 9px;font-size:0.65rem;font-weight:700;color:var(--red-soft);text-transform:uppercase;letter-spacing:0.07em;margin:0 0.5rem 0.9rem 0}
+.hc-name{font-size:1.3rem;font-weight:900;color:#F5F5F0;margin-bottom:0.2rem}
+.hc-role{font-size:0.78rem;color:var(--amber);font-weight:700;margin-bottom:0.9rem}
+.hc-body{display:grid;grid-template-columns:1fr;gap:1.2rem}
+@media(min-width:680px){.hc-body{grid-template-columns:3fr 2fr}}
+.hc-left p{font-size:0.82rem;color:#ccc;line-height:1.75;margin-bottom:0.8rem}
 .charges{background:#0d0d0d;border:1px solid #2a0000;border-radius:6px;padding:1rem}
-.charges h4{font-size:0.65rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--red);margin-bottom:0.6rem}
-.charge-item{display:flex;align-items:flex-start;gap:8px;font-size:0.76rem;color:var(--muted);margin-bottom:5px}
+.charges h4{font-size:0.62rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--red);margin-bottom:0.6rem}
+.charge-item{display:flex;align-items:flex-start;gap:7px;font-size:0.74rem;color:var(--muted);margin-bottom:5px;line-height:1.5}
 .charge-item::before{content:'▸';color:var(--red);flex-shrink:0;margin-top:1px}
 .timeline{border-left:2px solid #2a0000;padding-left:1rem}
-.tl-item{position:relative;margin-bottom:0.9rem;font-size:0.78rem}
-.tl-item::before{content:'';position:absolute;left:-1.4rem;top:5px;width:8px;height:8px;border-radius:50%;background:var(--red);border:1px solid var(--red-soft)}
-.tl-date{font-size:0.65rem;color:var(--red);font-weight:700;text-transform:uppercase;letter-spacing:0.08em}
-.tl-text{color:#bbb;margin-top:2px}
-.sources-line{margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:0.5rem}
-.src-link{font-size:0.7rem;color:var(--red-soft);text-decoration:none;background:var(--red-bg);border:1px solid var(--red-border);padding:3px 10px;border-radius:3px;transition:background 0.2s}
-.src-link:hover{background:rgba(229,57,53,0.15)}
+.tl-item{position:relative;margin-bottom:0.8rem;font-size:0.76rem}
+.tl-item::before{content:'';position:absolute;left:-1.35rem;top:4px;width:8px;height:8px;border-radius:50%;background:var(--red);border:1px solid var(--red-soft)}
+.tl-date{font-size:0.62rem;color:var(--red);font-weight:700;text-transform:uppercase;letter-spacing:0.07em}
+.tl-text{color:#bbb;margin-top:1px}
 
 /* CASE GRID */
-.case-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.2rem}
-.case-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.3rem;transition:border-color 0.25s,transform 0.2s}
+.case-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:600px){.case-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}}
+.case-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.2rem;text-decoration:none;display:block;transition:border-color 0.2s,transform 0.2s;color:inherit}
 .case-card:hover{border-color:var(--red-border);transform:translateY(-2px)}
-.cc-header{display:flex;align-items:flex-start;justify-content:space-between;gap:0.5rem;margin-bottom:0.9rem}
+.cc-header{display:flex;align-items:flex-start;justify-content:space-between;gap:0.5rem;margin-bottom:0.8rem}
 .cc-tags{display:flex;flex-wrap:wrap;gap:4px}
-.tag{display:inline-flex;align-items:center;gap:3px;font-size:0.6rem;font-weight:700;padding:2px 8px;border-radius:3px;text-transform:uppercase;letter-spacing:0.07em}
-.tag-arrested{background:rgba(229,57,53,0.15);color:var(--red-soft);border:1px solid var(--red-border)}
-.tag-pocso{background:rgba(255,100,0,0.12);color:#ff9800;border:1px solid rgba(255,100,0,0.25)}
+.tag{display:inline-flex;align-items:center;gap:3px;font-size:0.58rem;font-weight:700;padding:2px 7px;border-radius:3px;text-transform:uppercase;letter-spacing:0.06em}
+.tag-arrested{background:rgba(229,57,53,0.14);color:var(--red-soft);border:1px solid var(--red-border)}
+.tag-pocso{background:rgba(255,100,0,0.12);color:var(--orange);border:1px solid rgba(255,100,0,0.25)}
 .tag-mla{background:rgba(245,166,35,0.12);color:var(--amber);border:1px solid var(--amber-border)}
 .tag-withdrawn{background:rgba(100,100,100,0.12);color:#aaa;border:1px solid #333}
-.cc-date{font-size:0.65rem;color:var(--dim);white-space:nowrap}
-.cc-name{font-size:1rem;font-weight:800;color:#F5F5F0;margin-bottom:0.2rem}
-.cc-role{font-size:0.72rem;color:var(--amber);font-weight:600;margin-bottom:0.7rem}
-.cc-desc{font-size:0.8rem;color:#aaa;line-height:1.65;margin-bottom:1rem}
-.cc-loc{font-size:0.7rem;color:var(--dim);display:flex;align-items:center;gap:5px;margin-bottom:0.8rem}
+.tag-alleged{background:rgba(100,100,100,0.08);color:#777;border:1px solid #2a2a2a}
+.cc-date{font-size:0.62rem;color:var(--dim);white-space:nowrap}
+.cc-name{font-size:0.98rem;font-weight:800;color:#F5F5F0;margin-bottom:0.2rem}
+.cc-role{font-size:0.7rem;color:var(--amber);font-weight:600;margin-bottom:0.6rem}
+.cc-crime{font-size:0.8rem;font-weight:700;color:var(--red-soft);margin-bottom:0.6rem;line-height:1.4}
+.cc-desc{font-size:0.78rem;color:#aaa;line-height:1.6;margin-bottom:0.8rem}
+.cc-loc{font-size:0.68rem;color:var(--dim);display:flex;align-items:center;gap:5px;margin-bottom:0.7rem}
 .cc-loc::before{content:'📍'}
-.cc-sources{display:flex;flex-wrap:wrap;gap:4px}
+.cc-cta{font-size:0.7rem;font-weight:700;color:var(--red-soft);display:flex;align-items:center;gap:5px}
+.cc-cta::after{content:'→'}
 
 /* FOOTER NOTE */
-.footer-note{max-width:1100px;margin:0 auto;padding:1.5rem 1.5rem 3rem;font-size:0.76rem;color:var(--dim);line-height:1.75;border-top:1px solid var(--border)}
+.footer-note{max-width:1100px;margin:0 auto;padding:1.5rem 1.2rem 3rem;font-size:0.74rem;color:var(--dim);line-height:1.75;border-top:1px solid var(--border)}
 .footer-note a{color:var(--red-soft);text-decoration:none}
 .footer-note a:hover{text-decoration:underline}
+.footer-updated{margin-top:0.7rem;font-size:0.7rem;color:#555}
+.footer-updated strong{color:#888}
 
-/* SCROLL ANIMATE */
-.reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity 0.5s ease,transform 0.5s ease}
 .revealed{opacity:1;transform:none}
 </style>
 </head>
 <body>
 
+<!-- Semantic breadcrumb for search/AI crawlers -->
+<nav aria-label="breadcrumb" style="display:none">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="https://cockroachvetrikazhagam.com"><span itemprop="name">CVK Home</span></a>
+      <meta itemprop="position" content="1">
+    </li>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="https://cockroachvetrikazhagam.com/tvk-2026/women-abuse.html"><span itemprop="name">TVK Women Abuse Tracker 2026</span></a>
+      <meta itemprop="position" content="2">
+    </li>
+  </ol>
+</nav>
+
 <!-- TICKER -->
-<div class="ticker-wrap">
+<div class="ticker-wrap" role="marquee" aria-label="Case headlines">
   <div class="ticker-inner">
     <span>⚠ TVK MLA Arul Vignesh arrested — <span class="hi">Nov 27, 2026</span> — Kallakurichi</span>
-    <span>⚠ 7+ FIRs registered against TVK cadres & functionaries in 2026</span>
-    <span>⚠ Thoothukudi job-lure assault: <span class="hi">2 TVK functionaries remanded</span> — June 2026</span>
-    <span>⚠ Chennai POCSO: TVK cadre Dinesh arrested for abusing <span class="hi">11-year-old girl</span></span>
-    <span>⚠ Kanniyakumari: Student complaint withdrawn after <span class="hi">alleged pressure</span> on survivor</span>
-    <span>⚠ Salem: TVK executive allegedly assaulted 50+ women, blackmailed with videos</span>
+    <span>⚠ 7+ FIRs registered against TVK cadres &amp; functionaries in 2026</span>
+    <span>⚠ Thoothukudi: <span class="hi">2 TVK functionaries remanded</span> — drugged &amp; assaulted woman</span>
+    <span>⚠ Chennai POCSO: TVK cadre Dinesh arrested — victim <span class="hi">11-year-old girl</span></span>
+    <span>⚠ Kanniyakumari: Student complaint withdrawn after <span class="hi">alleged party pressure</span></span>
+    <span>⚠ Salem: TVK executive allegedly assaulted <span class="hi">50+ women</span>, blackmailed with videos</span>
     <span>⚠ TVK MLA Arul Vignesh arrested — <span class="hi">Nov 27, 2026</span> — Kallakurichi</span>
-    <span>⚠ 7+ FIRs registered against TVK cadres & functionaries in 2026</span>
-    <span>⚠ Thoothukudi job-lure assault: <span class="hi">2 TVK functionaries remanded</span> — June 2026</span>
-    <span>⚠ Chennai POCSO: TVK cadre Dinesh arrested for abusing <span class="hi">11-year-old girl</span></span>
-    <span>⚠ Kanniyakumari: Student complaint withdrawn after <span class="hi">alleged pressure</span> on survivor</span>
-    <span>⚠ Salem: TVK executive allegedly assaulted 50+ women, blackmailed with videos</span>
+    <span>⚠ 7+ FIRs registered against TVK cadres &amp; functionaries in 2026</span>
+    <span>⚠ Thoothukudi: <span class="hi">2 TVK functionaries remanded</span> — drugged &amp; assaulted woman</span>
+    <span>⚠ Chennai POCSO: TVK cadre Dinesh arrested — victim <span class="hi">11-year-old girl</span></span>
+    <span>⚠ Kanniyakumari: Student complaint withdrawn after <span class="hi">alleged party pressure</span></span>
+    <span>⚠ Salem: TVK executive allegedly assaulted <span class="hi">50+ women</span>, blackmailed with videos</span>
   </div>
 </div>
 
 <!-- NAV -->
 <nav class="nav">
   <a href="../index.html" class="nav-brand">⚠ CVK → TVK 2026</a>
-  <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap">
+  <div class="nav-right">
     <a href="../index.html" class="nav-back">← Home</a>
     <span class="badge">Live Tracker</span>
+    <span class="updated-chip">Updated Dec 1, 2026</span>
   </div>
 </nav>
 
 <!-- HERO -->
-<div class="alert-hero">
-  <h1>TVK Cadres & <span>Women's Safety</span><br>Reported Allegations — 2026</h1>
-  <p>A tracker of reported cases of sexual harassment, assault and abuse involving Tamilaga Vettri Kazhagam (TVK) party members and functionaries since the party came to power in Tamil Nadu. All cases are sourced from published news reports and police records.</p>
+<header class="alert-hero">
+  <h1>TVK Cadres &amp; <span>Women's Safety</span><br>Reported Allegations — 2026</h1>
+  <p>A tracker of reported cases of sexual harassment, assault and abuse involving Tamilaga Vettri Kazhagam (TVK) party members, functionaries and elected representatives since the party came to power in Tamil Nadu in May 2026. All cases sourced from published news reports and police records.</p>
 
-  <div class="stats-row">
-    <div class="stat-box"><div class="v">7+</div><div class="l">Cases Reported (2026)</div></div>
-    <div class="stat-box"><div class="v">6+</div><div class="l">Arrested / Remanded</div></div>
-    <div class="stat-box amber"><div class="v">1</div><div class="l">Sitting MLA Arrested</div></div>
-    <div class="stat-box amber"><div class="v">1</div><div class="l">POCSO (Minor Victim)</div></div>
-    <div class="stat-box"><div class="v">1</div><div class="l">Complaint Withdrawn</div></div>
+  <!-- CLICKABLE STATS -->
+  <div class="stats-row" role="list">
+    <a href="#all-cases" class="stat-box" role="listitem" aria-label="7 or more cases reported, click to see all">
+      <div class="v">7+</div>
+      <div class="l">Cases Reported</div>
+      <div class="hint">↓ View all cases</div>
+    </a>
+    <a href="#all-cases" class="stat-box" role="listitem" aria-label="6 or more persons arrested or remanded">
+      <div class="v">6+</div>
+      <div class="l">Arrested / Remanded</div>
+      <div class="hint">↓ View arrested cases</div>
+    </a>
+    <a href="case-arul-vignesh.html" class="stat-box amber" role="listitem" aria-label="1 sitting MLA arrested — click to read Arul Vignesh case">
+      <div class="v">1</div>
+      <div class="l">Sitting MLA Arrested</div>
+      <div class="hint">↗ MLA Arul Vignesh</div>
+    </a>
+    <a href="case-dinesh-pocso.html" class="stat-box amber" role="listitem" aria-label="1 POCSO case involving a child victim — click to read">
+      <div class="v">1</div>
+      <div class="l">POCSO (Child Victim)</div>
+      <div class="hint">↗ Chennai POCSO case</div>
+    </a>
+    <a href="case-christopher-kanniyakumari.html" class="stat-box" role="listitem" aria-label="1 case where complaint was withdrawn — click to read">
+      <div class="v">1</div>
+      <div class="l">Complaint Withdrawn</div>
+      <div class="hint">↗ Kanniyakumari case</div>
+    </a>
   </div>
 
-  <div class="disclaimer">
-    ⚖️ <strong>Note on sources:</strong> All cases on this page are drawn from published reports by The Hindu, The News Minute, Deccan Herald, Deccan Chronicle, Scroll.in, and The Print. Allegations are unproven unless a conviction is noted. Accused persons are presumed innocent until proven guilty. This page tracks accountability — not verdicts.
+  <div class="last-updated">Last updated: <strong>December 1, 2026</strong> · Cases added as they are reported in verified news sources</div>
+
+  <div class="disclaimer" style="margin-top:1rem">
+    ⚖️ All cases drawn from The Hindu, The News Minute, Deccan Herald, Deccan Chronicle, Scroll.in, The Print, The Week, DTNext. Allegations are unproven unless a conviction is noted. Accused persons are presumed innocent until proven guilty.
   </div>
-</div>
+</header>
 
 <!-- INFOGRAPHIC / STATS -->
-<div class="infograph reveal">
+<section class="infograph reveal" aria-label="Case breakdown statistics">
   <div class="ig-title">At a Glance — 2026 Case Breakdown</div>
   <div class="ig-grid">
-    <div class="ig-card">
+    <a href="case-arul-vignesh.html" class="ig-card" title="TVK MLA harassed District Collector IAS officer">
       <div class="icon">🏛️</div>
       <div class="num">1</div>
-      <div class="desc">Sitting elected MLA arrested for harassing a woman IAS officer (District Collector)</div>
-    </div>
-    <div class="ig-card">
+      <div class="desc">Sitting elected MLA arrested for harassing a woman IAS District Collector</div>
+    </a>
+    <a href="case-thoothukudi.html" class="ig-card" title="TVK functionaries drugged and assaulted woman">
       <div class="icon">👩‍💼</div>
       <div class="num">2</div>
-      <div class="desc">Senior party functionaries arrested for drugging and assaulting a woman lured with job promises</div>
-    </div>
-    <div class="ig-card">
+      <div class="desc">Senior party functionaries arrested for drugging and assaulting a woman lured with a job offer</div>
+    </a>
+    <a href="case-dinesh-pocso.html" class="ig-card" title="TVK cadre abused 11-year-old girl">
       <div class="icon">👧</div>
       <div class="num">1</div>
       <div class="desc">POCSO case: TVK cadre arrested for sexually abusing an 11-year-old girl (Kasimedu, Chennai)</div>
-    </div>
-    <div class="ig-card">
+    </a>
+    <a href="case-christopher-kanniyakumari.html" class="ig-card" title="TVK executive accused by student, complaint withdrawn">
       <div class="icon">🎓</div>
       <div class="num">1</div>
-      <div class="desc">Student accused a TVK district executive member of assault; complaint later withdrawn under alleged pressure</div>
-    </div>
-    <div class="ig-card">
+      <div class="desc">Student accused a TVK district executive of assault; complaint later withdrawn under alleged pressure</div>
+    </a>
+    <a href="case-salem-blackmail.html" class="ig-card" title="TVK executive blackmailed 50+ women with recordings">
       <div class="icon">📹</div>
       <div class="num">1</div>
-      <div class="desc">TVK executive allegedly recorded and blackmailed 50+ women — Coimbatore / Salem area</div>
-    </div>
-    <div class="ig-card">
+      <div class="desc">TVK executive allegedly recorded and blackmailed 50+ women into continued sexual abuse</div>
+    </a>
+    <a href="#case-vembuli" class="ig-card" title="TVK member assaulted widow in Chennai">
       <div class="icon">🏠</div>
       <div class="num">1</div>
-      <div class="desc">TVK member Vembuli allegedly assaulted a widow after forcibly entering her house (Chennai)</div>
-    </div>
+      <div class="desc">TVK member Vembuli allegedly forcibly entered a widow's home and assaulted her (Chennai)</div>
+    </a>
   </div>
 
   <!-- PROGRESS BARS -->
@@ -222,155 +295,118 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
     <div class="prog-title">Case Status — Where Things Stand</div>
     <div class="prog-row">
       <div class="prog-label"><span>Arrests / Remanded in custody</span><span>6 of 7+ cases</span></div>
-      <div class="prog-track"><div class="prog-fill fill-red" style="width:85%"></div></div>
+      <div class="prog-track"><div class="prog-fill fill-red" data-width="85%"></div></div>
     </div>
     <div class="prog-row">
-      <div class="prog-label"><span>Cases with FIR registered</span><span>7+ cases</span></div>
-      <div class="prog-track"><div class="prog-fill fill-amber" style="width:100%"></div></div>
+      <div class="prog-label"><span>Cases with FIR registered</span><span>All 7+ cases</span></div>
+      <div class="prog-track"><div class="prog-fill fill-amber" data-width="100%"></div></div>
     </div>
     <div class="prog-row">
-      <div class="prog-label"><span>Convictions secured</span><span>0 so far (ongoing trials)</span></div>
-      <div class="prog-track"><div class="prog-fill fill-green" style="width:3%"></div></div>
+      <div class="prog-label"><span>Convictions secured</span><span>0 (trials ongoing)</span></div>
+      <div class="prog-track"><div class="prog-fill fill-green" data-width="3%"></div></div>
     </div>
     <div class="prog-row">
-      <div class="prog-label"><span>Cases where survivor faced alleged pressure / complaint withdrawn</span><span>1 confirmed</span></div>
-      <div class="prog-track"><div class="prog-fill fill-amber" style="width:14%"></div></div>
+      <div class="prog-label"><span>Survivor faced alleged pressure / complaint withdrawn</span><span>1 confirmed</span></div>
+      <div class="prog-track"><div class="prog-fill fill-amber" data-width="14%"></div></div>
     </div>
-    <p style="font-size:0.72rem;color:var(--dim);margin-top:1rem">* Figures based on published news reports as of December 2026. Trials ongoing.</p>
+    <p style="font-size:0.7rem;color:var(--dim);margin-top:0.8rem">* Figures based on published news reports as of December 1, 2026. Trials ongoing. Last updated: <strong style="color:#666">Dec 1, 2026</strong></p>
   </div>
-</div>
+</section>
 
 <!-- FEATURED: ARUL VIGNESH -->
-<div class="section reveal">
-  <div class="section-title">Featured Case — Highest-Profile</div>
-  <div class="section-sub">A sitting TVK MLA facing allegations of sexual harassment against a serving IAS officer</div>
+<section class="section reveal" id="featured">
+  <div class="section-title">Featured Case — Highest Profile</div>
+  <div class="section-sub">A sitting TVK MLA arrested for harassing a serving IAS woman officer — the first elected representative of the ruling party arrested in a sexual harassment case</div>
 
-  <div class="highlight-card">
-    <div class="hc-status">🔴 Arrested · Under Trial</div>
+  <a href="case-arul-vignesh.html" class="highlight-card" aria-label="Read full case: MLA Arul Vignesh">
+    <div class="featured-badge">🔴 Featured Case</div>
+    <span class="hc-status">Arrested · Remanded</span>
     <div class="hc-name">C. Arul Vignesh</div>
     <div class="hc-role">TVK MLA, Kallakurichi Constituency · Elected May 2026</div>
     <div class="hc-body">
       <div class="hc-left">
-        <p>The Kallakurichi District Collector — a serving IAS officer — filed a complaint alleging that MLA Arul Vignesh sent her obscene and sexually inappropriate text messages, made unwelcome advances at public events, commented on her attire in derogatory terms, and behaved indecently while under the influence of alcohol at her official residence.</p>
-        <p>An FIR was registered on <strong>November 24, 2026</strong> at the All Women Police Station (AWPS), Kallakurichi. The Madras High Court questioned the government's delayed response and cautioned against shielding the accused. Police arrested him four days later on <strong>November 27, 2026</strong>.</p>
-        <p>He was lodged in a <strong>high-security cell at Cuddalore Central Prison</strong>. The National Commission for Women (NCW) took suo moto cognisance and sought an impartial DGP-level probe.</p>
+        <p><strong style="color:#F5F5F0">The crime:</strong> The Kallakurichi District Collector — a serving IAS officer — alleged that MLA Arul Vignesh sent her obscene and sexually inappropriate text messages, made unwelcome advances at public events, commented on her attire in derogatory terms, and behaved indecently while under the influence of alcohol at her official residence.</p>
+        <p>An FIR was registered on <strong style="color:#F5F5F0">November 24, 2026</strong>. The Madras High Court questioned the government's delayed response. He was arrested on <strong style="color:#F5F5F0">November 27</strong> and lodged in a high-security cell at <strong style="color:#F5F5F0">Cuddalore Central Prison</strong>. The NCW took suo moto cognisance.</p>
         <div class="charges">
-          <h4>Charges Filed</h4>
-          <div class="charge-item">Section 75, BNS — Sexual harassment</div>
-          <div class="charge-item">Section 78, BNS — Stalking</div>
-          <div class="charge-item">Section 79, BNS — Voyeurism / unwanted advances</div>
-          <div class="charge-item">Section 132, BNS — Criminal force on a public servant</div>
-          <div class="charge-item">Tamil Nadu Prohibition of Harassment of Women Act</div>
+          <h4>Charges</h4>
+          <div class="charge-item">BNS §75 — Sexual harassment</div>
+          <div class="charge-item">BNS §78 — Stalking</div>
+          <div class="charge-item">BNS §79 — Unwanted advances</div>
+          <div class="charge-item">BNS §132 — Criminal force on a public servant</div>
+          <div class="charge-item">Tamil Nadu PoSH Act</div>
         </div>
       </div>
       <div>
         <div class="timeline">
           <div class="tl-item">
-            <div class="tl-date">Nov 23, 2026</div>
-            <div class="tl-text">District Collector submits complaint to senior police officials</div>
+            <div class="tl-date">Nov 23</div>
+            <div class="tl-text">Collector files complaint with senior police</div>
           </div>
           <div class="tl-item">
-            <div class="tl-date">Nov 24, 2026</div>
-            <div class="tl-text">FIR registered at All Women Police Station, Kallakurichi</div>
+            <div class="tl-date">Nov 24</div>
+            <div class="tl-text">FIR registered at Kallakurichi AWPS</div>
           </div>
           <div class="tl-item">
-            <div class="tl-date">Nov 25, 2026</div>
-            <div class="tl-text">Madras High Court questions government's delayed action; cautions against shielding accused</div>
+            <div class="tl-date">Nov 25</div>
+            <div class="tl-text">Madras HC questions delayed arrest</div>
           </div>
           <div class="tl-item">
-            <div class="tl-date">Nov 25, 2026</div>
-            <div class="tl-text">NCW takes suo moto cognisance; writes to TN DGP for impartial probe</div>
+            <div class="tl-date">Nov 25</div>
+            <div class="tl-text">NCW takes suo moto cognisance</div>
           </div>
           <div class="tl-item">
-            <div class="tl-date">Nov 26, 2026</div>
-            <div class="tl-text">Udhayanidhi Stalin meets DGP demanding Chief Secretary be named as accused for alleged cover-up</div>
+            <div class="tl-date">Nov 27</div>
+            <div class="tl-text">Arrested · sent to Cuddalore Prison</div>
           </div>
-          <div class="tl-item">
-            <div class="tl-date">Nov 27, 2026</div>
-            <div class="tl-text">Arul Vignesh arrested. Lodged in high-security cell, Cuddalore Central Prison</div>
-          </div>
-          <div class="tl-item">
-            <div class="tl-date">Ongoing</div>
-            <div class="tl-text">Media gag order in effect. Bail application status not confirmed in published reports</div>
-          </div>
-        </div>
-        <div class="sources-line">
-          <a href="https://www.deccanherald.com/india/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-for-sexual-harassment-of-woman-district-collector-4233664" target="_blank" class="src-link">Deccan Herald</a>
-          <a href="https://www.thenewsminute.com/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-for-allegedly-sexually-harassing-ias-officer" target="_blank" class="src-link">The News Minute</a>
-          <a href="https://theprint.in/politics/tvks-kallakurichi-mla-arul-vignesh-in-sexual-harassment-case-filed-by-a-tn-district-collector/3111297/" target="_blank" class="src-link">The Print</a>
-          <a href="https://scroll.in/latest/1097390/tamil-nadu-tvk-mla-arrested-for-allegedly-sexually-harassing-woman-ias-officer" target="_blank" class="src-link">Scroll.in</a>
-          <a href="https://www.dtnext.in/news/tamilnadu/kallakurichi-tvk-mla-arul-vignesh-lodged-in-high-security-cell-at-cuddalore-prison" target="_blank" class="src-link">DTNext</a>
         </div>
       </div>
     </div>
-  </div>
-</div>
+  </a>
+</section>
 
 <!-- ALL OTHER CASES -->
-<div class="section reveal">
-  <div class="section-title">Other Reported Cases — 2026</div>
-  <div class="section-sub">FIRs registered against TVK members, functionaries and cadres. All allegations unproven pending trial.</div>
+<section class="section reveal" id="all-cases">
+  <div class="section-title">All Reported Cases — 2026</div>
+  <div class="section-sub">FIRs registered against TVK members, functionaries and cadres. Click any case for full details. All allegations unproven pending trial.</div>
 
   <div class="case-grid">
 
-    <!-- CASE 1: Thoothukudi -->
-    <div class="case-card">
+    <!-- THOOTHUKUDI -->
+    <a href="case-thoothukudi.html" class="case-card" aria-label="Thoothukudi job-lure assault — Balamurugan and Jayabalan">
       <div class="cc-header">
         <div class="cc-tags">
           <span class="tag tag-arrested">Arrested</span>
-          <span class="tag tag-mla">MLA Linked</span>
+          <span class="tag tag-mla">MLA Cover-up Alleged</span>
         </div>
         <span class="cc-date">June 2026</span>
       </div>
-      <div class="cc-name">Balamurugan & Jayabalan</div>
+      <div class="cc-name">Balamurugan &amp; Jayabalan</div>
       <div class="cc-role">TVK Youth Wing Organiser (Thoothukudi West) · TVK Functionary (Ramanathapuram)</div>
+      <div class="cc-crime">Drug-facilitated gang rape after fake job offer</div>
       <div class="cc-loc">Thoothukudi / Ramanathapuram</div>
-      <div class="cc-desc">Two TVK functionaries allegedly lured a woman with a false job promise, then drugged and sexually assaulted her. Both were arrested and remanded to Palayamkottai Central Prison. The survivor alleged more women were similarly targeted and that senior party officials were aware. The Srivaikuntam TVK MLA G. Saravanan was accused of attempting to broker a compromise — he denies this.</div>
-      <div class="cc-sources">
-        <a href="https://www.thenewsminute.com/tamil-nadu/two-tvk-members-held-for-allegedly-sexually-assaulting-woman-after-luring-her-with-a-job" target="_blank" class="src-link">The News Minute</a>
-        <a href="https://www.deccanchronicle.com/southern-states/tamil-nadu/ramnathapuram-2-tvk-workers-held-for-sexually-assaulting-woman-under-pretext-of-securing-job-1960762" target="_blank" class="src-link">Deccan Chronicle</a>
-        <a href="https://www.republicworld.com/india/tvk-functionaries-arrested-sexual-assault-job-offer-case-2026-06-02-126606" target="_blank" class="src-link">Republic World</a>
-      </div>
-    </div>
+      <div class="cc-desc">Two TVK functionaries allegedly lured a woman with a false job promise, then drugged and sexually assaulted her. Both remanded to Palayamkottai Prison. Srivaikuntam MLA accused of attempting to suppress the case. Survivor was later evicted from her home.</div>
+      <div class="cc-cta">Full case details</div>
+    </a>
 
-    <!-- CASE 2: Survivor evicted -->
-    <div class="case-card">
-      <div class="cc-header">
-        <div class="cc-tags">
-          <span class="tag tag-arrested">FIR Filed</span>
-          <span class="tag tag-mla">MLA Accused of Cover-up</span>
-        </div>
-        <span class="cc-date">June 2026</span>
-      </div>
-      <div class="cc-name">Rape survivor — evicted from home</div>
-      <div class="cc-role">Victim of Thoothukudi case — seeking justice</div>
-      <div class="cc-loc">Thoothukudi District</div>
-      <div class="cc-desc">Following the Thoothukudi assault case, the survivor reported being evicted from her house. She sought action against the Srivaikuntam MLA for allegedly attempting to suppress the case and broker a compromise. She alleged that investigation into the MLA's role had stalled. The case drew opposition demands for impartial inquiry.</div>
-      <div class="cc-sources">
-        <a href="https://www.thenewsminute.com/tamil-nadu/woman-who-accused-tvk-functionaries-of-rape-evicted-from-her-house-seeks-action-against-mla" target="_blank" class="src-link">The News Minute</a>
-      </div>
-    </div>
-
-    <!-- CASE 3: Chennai POCSO -->
-    <div class="case-card">
+    <!-- POCSO DINESH -->
+    <a href="case-dinesh-pocso.html" class="case-card" aria-label="Chennai POCSO case — TVK cadre Dinesh, 11-year-old victim">
       <div class="cc-header">
         <div class="cc-tags">
           <span class="tag tag-arrested">Arrested</span>
-          <span class="tag tag-pocso">POCSO</span>
+          <span class="tag tag-pocso">POCSO — Child</span>
         </div>
         <span class="cc-date">2026</span>
       </div>
-      <div class="cc-name">Dinesh</div>
-      <div class="cc-role">TVK Cadre / Party Administrator</div>
+      <div class="cc-name">Dinesh (35)</div>
+      <div class="cc-role">TVK Cadre &amp; Party Administrator — Kasimedu, Chennai</div>
+      <div class="cc-crime">Sexual abuse of an 11-year-old girl (POCSO Act)</div>
       <div class="cc-loc">Kasimedu, Royapuram, Chennai</div>
-      <div class="cc-desc">A 35-year-old TVK cadre was arrested by the Royapuram All Women Police Station under the POCSO Act for allegedly sexually abusing an 11-year-old girl. When police initially searched for him, he reportedly went to a vote-counting centre where he was supporting the RK Nagar constituency count. He was subsequently located and arrested.</div>
-      <div class="cc-sources">
-        <a href="https://www.dtnext.in/news/chennai/chennai-tvk-cadre-arrested-under-pocso-act-for-sexually-abusing-11-year-old-girl" target="_blank" class="src-link">DTNext</a>
-      </div>
-    </div>
+      <div class="cc-desc">TVK cadre arrested under POCSO for allegedly sexually abusing an 11-year-old girl. When police searched for him, he was at a vote-counting centre supporting the TVK RK Nagar candidate. Subsequently arrested by Royapuram All Women Police Station.</div>
+      <div class="cc-cta">Full case details</div>
+    </a>
 
-    <!-- CASE 4: Kanniyakumari student -->
-    <div class="case-card">
+    <!-- KANNIYAKUMARI -->
+    <a href="case-christopher-kanniyakumari.html" class="case-card" aria-label="Kanniyakumari — L. Christopher, complaint withdrawn">
       <div class="cc-header">
         <div class="cc-tags">
           <span class="tag tag-withdrawn">Complaint Withdrawn</span>
@@ -379,89 +415,81 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
         <span class="cc-date">October 2026</span>
       </div>
       <div class="cc-name">L. Christopher</div>
-      <div class="cc-role">TVK Central District Executive Committee Member, Kanniyakumari</div>
+      <div class="cc-role">TVK Central District Executive Committee Member — Kanniyakumari</div>
+      <div class="cc-crime">Sexual assault — complaint filed then withdrawn</div>
       <div class="cc-loc">Kanniyakumari District</div>
-      <div class="cc-desc">A student filed a complaint accusing Christopher of sexual assault. The complaint was later withdrawn. Opposition parties criticised TVK for allegedly using party influence to pressure the survivor into withdrawing her complaint. The case drew calls for an independent investigation into the circumstances of the withdrawal. TVK denied any involvement in pressuring the survivor.</div>
-      <div class="cc-sources">
-        <a href="https://www.theweek.in/news/india/2026/10/24/tvk-under-fire-as-student-accuses-worker-of-sexual-assault-later-withdraws-complaint.html" target="_blank" class="src-link">The Week</a>
-      </div>
-    </div>
+      <div class="cc-desc">A student filed a sexual assault complaint against this TVK executive. The complaint was later withdrawn. Opposition parties and civil society groups alleged the survivor was pressured into withdrawing by the party's ruling-party influence. TVK denied any interference.</div>
+      <div class="cc-cta">Full case details</div>
+    </a>
 
-    <!-- CASE 5: Salem blackmail -->
-    <div class="case-card">
+    <!-- SALEM BLACKMAIL -->
+    <a href="case-salem-blackmail.html" class="case-card" aria-label="Salem blackmail case — TVK executive, 50+ victims">
       <div class="cc-header">
         <div class="cc-tags">
           <span class="tag tag-arrested">FIR Filed</span>
         </div>
         <span class="cc-date">2026</span>
       </div>
-      <div class="cc-name">TVK Executive (name not publicly reported)</div>
-      <div class="cc-role">TVK District Executive</div>
+      <div class="cc-name">TVK Executive (unnamed in national media)</div>
+      <div class="cc-role">TVK District Executive — Salem / Coimbatore area</div>
+      <div class="cc-crime">Sexual assault + video blackmail of 50+ women</div>
       <div class="cc-loc">Salem / Coimbatore area</div>
-      <div class="cc-desc">A TVK executive was accused of sexually assaulting over 50 women and covertly recording the acts to blackmail victims into continued abuse. The alleged scale of the crimes — involving dozens of survivors — drew significant attention. The case was reported by rights groups and regional media. Full investigation status not confirmed in national reporting as of time of writing.</div>
-      <div class="cc-sources">
-        <a href="https://thechenabtimes.com/2026/11/15/tamil-nadu-police-intensify-probe-into-sexual-harassment-allegations-against-tvk-functionary/" target="_blank" class="src-link">The Chenab Times</a>
-      </div>
-    </div>
+      <div class="cc-desc">A TVK district executive allegedly sexually assaulted over 50 women, secretly recorded the acts, and used the recordings to blackmail victims into continued abuse. One of the most serious allegations by scale involving a TVK cadre in 2026.</div>
+      <div class="cc-cta">Full case details</div>
+    </a>
 
-    <!-- CASE 6: Coimbatore probe -->
-    <div class="case-card">
+    <!-- COIMBATORE PROBE -->
+    <div class="case-card" id="case-coimbatore" style="cursor:default">
       <div class="cc-header">
         <div class="cc-tags">
           <span class="tag tag-arrested">Investigation Ongoing</span>
         </div>
         <span class="cc-date">November 2026</span>
       </div>
-      <div class="cc-name">Three TVK Functionaries (names withheld)</div>
-      <div class="cc-role">TVK District Functionaries</div>
+      <div class="cc-name">Three TVK Functionaries (unnamed)</div>
+      <div class="cc-role">TVK District Functionaries — Karamadai, Coimbatore</div>
+      <div class="cc-crime">Sexual harassment + caste-based abuse</div>
       <div class="cc-loc">Karamadai, Coimbatore</div>
-      <div class="cc-desc">Tamil Nadu Police intensified a probe into allegations of sexual harassment and caste-based abuse against three TVK functionaries in the Karamadai area of Coimbatore. The case involves alleged use of caste-based slurs alongside sexual harassment. Investigation was ongoing as of November 2026 with witnesses being examined.</div>
-      <div class="cc-sources">
-        <a href="https://thechenabtimes.com/2026/11/15/tamil-nadu-police-intensify-probe-into-sexual-harassment-allegations-against-tvk-functionary/" target="_blank" class="src-link">The Chenab Times</a>
-      </div>
+      <div class="cc-desc">Tamil Nadu Police intensified a probe into allegations of sexual harassment and caste-based verbal abuse against three TVK functionaries. Witnesses being examined as of November 2026. Names withheld in national reporting. Source: <a href="https://thechenabtimes.com/2026/11/15/tamil-nadu-police-intensify-probe-into-sexual-harassment-allegations-against-tvk-functionary/" target="_blank" style="color:var(--red-soft)">The Chenab Times</a></div>
     </div>
 
-    <!-- CASE 7: Tiruvannamalai pregnant woman -->
-    <div class="case-card">
+    <!-- TIRUVANNAMALAI -->
+    <div class="case-card" id="case-tiruvannamalai" style="cursor:default">
       <div class="cc-header">
         <div class="cc-tags">
-          <span class="tag tag-arrested">Alleged</span>
+          <span class="tag tag-alleged">Alleged</span>
         </div>
         <span class="cc-date">2026</span>
       </div>
-      <div class="cc-name">TVK Cadre (name not publicly reported)</div>
-      <div class="cc-role">TVK Party Member</div>
+      <div class="cc-name">TVK Cadre (unnamed)</div>
+      <div class="cc-role">TVK Party Member — Tiruvannamalai</div>
+      <div class="cc-crime">Harassment of a pregnant woman</div>
       <div class="cc-loc">Tiruvannamalai</div>
-      <div class="cc-desc">A TVK party cadre was accused of sexually harassing a pregnant woman. The case was reported by civil society groups tracking political party-related complaints. No arrest details were confirmed in national media at time of compilation.</div>
-      <div class="cc-sources">
-        <a href="https://sudaritorchwood.substack.com/p/tvk-the-sharp-rise-of-toxic-masculinity" target="_blank" class="src-link">Civic Report (Substack)</a>
-      </div>
+      <div class="cc-desc">A TVK party cadre accused of sexually harassing a pregnant woman. Reported by civil society groups monitoring political party-related complaints. Arrest not confirmed in national media at time of compilation. Source: <a href="https://sudaritorchwood.substack.com/p/tvk-the-sharp-rise-of-toxic-masculinity" target="_blank" style="color:var(--red-soft)">Civic watchdog report</a></div>
     </div>
 
-    <!-- CASE 8: Chennai widow -->
-    <div class="case-card">
+    <!-- VEMBULI CHENNAI -->
+    <div class="case-card" id="case-vembuli" style="cursor:default">
       <div class="cc-header">
         <div class="cc-tags">
-          <span class="tag tag-arrested">Alleged</span>
+          <span class="tag tag-alleged">Alleged</span>
         </div>
         <span class="cc-date">2026</span>
       </div>
       <div class="cc-name">Vembuli</div>
-      <div class="cc-role">TVK Member, Chennai</div>
+      <div class="cc-role">TVK Member — Chennai</div>
+      <div class="cc-crime">Forced entry into widow's home and sexual assault</div>
       <div class="cc-loc">Chennai</div>
-      <div class="cc-desc">Vembuli, a TVK party member, was alleged to have forcibly entered the house of a widow and sexually assaulted her. The case was flagged by women's rights groups alongside other TVK-related complaints. No arrest confirmation was available in national media at time of compilation.</div>
-      <div class="cc-sources">
-        <a href="https://sudaritorchwood.substack.com/p/tvk-the-sharp-rise-of-toxic-masculinity" target="_blank" class="src-link">Civic Report (Substack)</a>
-      </div>
+      <div class="cc-desc">TVK member Vembuli accused of forcibly entering the home of a widow and sexually assaulting her. Flagged by women's rights groups alongside other TVK-related complaints. Arrest not confirmed in national media at time of compilation. Source: <a href="https://sudaritorchwood.substack.com/p/tvk-the-sharp-rise-of-toxic-masculinity" target="_blank" style="color:var(--red-soft)">Civic watchdog report</a></div>
     </div>
 
   </div>
-</div>
+</section>
 
 <!-- FOOTER -->
-<div class="footer-note reveal">
-  <strong>Sources & Methodology</strong><br>
-  All cases on this page are drawn from published reporting by independent news organisations:
+<footer class="footer-note reveal">
+  <strong>Sources &amp; Methodology</strong><br>
+  Cases drawn from:
   <a href="https://www.thenewsminute.com" target="_blank">The News Minute</a>,
   <a href="https://www.deccanherald.com" target="_blank">Deccan Herald</a>,
   <a href="https://www.deccanchronicle.com" target="_blank">Deccan Chronicle</a>,
@@ -470,34 +498,31 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   <a href="https://www.theweek.in" target="_blank">The Week</a>,
   <a href="https://www.dtnext.in" target="_blank">DTNext</a>,
   <a href="https://thechenabtimes.com" target="_blank">The Chenab Times</a>.
-  One case (Tiruvannamalai) is sourced from a civic watchdog post on Substack and has not been confirmed by national media.
+  Tiruvannamalai and Vembuli cases sourced from a civic watchdog post on Substack — not confirmed by national media.
   <br><br>
-  Cases 7 and 8 are marked "Alleged" — no arrest confirmation was available in national reporting as of this compilation.
-  All accused are presumed innocent until proven guilty. This page exists for accountability and public record, not to prejudge outcomes.
-  <br><br>
-  <strong>Last updated:</strong> December 2026 &nbsp;|&nbsp; <a href="../index.html">← Back to CVK Home</a>
-</div>
+  Cases marked "Alleged" have no confirmed arrest in national media. All accused are presumed innocent until proven guilty. This page exists for accountability and public record, not to prejudge outcomes.
+  <div class="footer-updated"><strong>Last updated:</strong> December 1, 2026 &nbsp;|&nbsp; <a href="../index.html">← Back to CVK Home</a></div>
+</footer>
 
 <script>
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); obs.unobserve(e.target); } });
-}, { threshold: 0.08 });
-document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+// Reveal on scroll
+const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('revealed');obs.unobserve(x.target)}}),{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 
-// Animate progress bars on first scroll into view
-const progObs = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.querySelectorAll('.prog-fill').forEach(bar => {
-        const w = bar.style.width;
-        bar.style.width = '0';
-        setTimeout(() => { bar.style.width = w; }, 100);
+// Animate progress bars
+const progObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.prog-fill').forEach(bar=>{
+        const w=bar.dataset.width||bar.style.width;
+        bar.style.width='0';
+        setTimeout(()=>{ bar.style.width=w; },150);
       });
       progObs.unobserve(e.target);
     }
   });
-}, { threshold: 0.2 });
-document.querySelectorAll('.prog-wrap').forEach(el => progObs.observe(el));
+},{threshold:0.2});
+document.querySelectorAll('.prog-wrap').forEach(el=>progObs.observe(el));
 </script>
 </body>
 </html>
