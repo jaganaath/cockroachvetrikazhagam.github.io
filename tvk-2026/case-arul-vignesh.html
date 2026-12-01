@@ -79,6 +79,30 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
 .back-btn{font-size:0.78rem;color:var(--red-soft);text-decoration:none;background:var(--red-bg);border:1px solid var(--red-border);padding:7px 16px;border-radius:5px;transition:background 0.2s}
 .back-btn:hover{background:rgba(229,57,53,0.14)}
 
+/* GRAPHICAL TIMELINE */
+.gtl-wrap{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.3rem;margin-bottom:1.3rem}
+.gtl-title{font-size:0.62rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--red);margin-bottom:1.2rem}
+.gtl{position:relative;padding-left:1.8rem}
+.gtl::before{content:'';position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:linear-gradient(to bottom,var(--red-border),rgba(229,57,53,0.05));border-radius:2px}
+.gtl-step{position:relative;margin-bottom:1.1rem}
+.gtl-step:last-child{margin-bottom:0}
+.gtl-dot{position:absolute;left:-1.8rem;top:4px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid var(--bg);box-shadow:0 0 0 2px var(--red-border);z-index:1;transition:transform 0.2s,box-shadow 0.2s}
+.gtl-step:hover .gtl-dot{transform:scale(1.3);box-shadow:0 0 0 2px var(--red),0 0 10px rgba(229,57,53,0.35)}
+.gtl-dot.amber{background:var(--amber);box-shadow:0 0 0 2px var(--amber-border)}
+.gtl-date{font-size:0.62rem;font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:0.07em;margin-bottom:2px}
+.gtl-desc{font-size:0.8rem;color:var(--muted);line-height:1.55}
+
+/* CASE NAV */
+.case-nav{max-width:960px;margin:0 auto;padding:1.5rem 1.2rem 2.5rem;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0.7rem}
+.case-nav-btn{display:flex;align-items:center;gap:7px;font-size:0.76rem;font-weight:700;color:var(--red-soft);text-decoration:none;background:var(--red-bg);border:1px solid var(--red-border);padding:9px 16px;border-radius:6px;transition:background 0.2s,transform 0.15s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.case-nav-btn:hover{background:rgba(229,57,53,0.14);transform:translateY(-1px)}
+.case-nav-btn.next{flex-direction:row-reverse;justify-self:end;text-align:right}
+.case-nav-center{text-align:center}
+.case-nav-center a{font-size:0.7rem;color:var(--muted);text-decoration:none;background:var(--surface);border:1px solid var(--border);padding:7px 12px;border-radius:5px;white-space:nowrap}
+.case-nav-center a:hover{color:var(--red-soft);border-color:var(--red-border)}
+.case-nav-label{font-size:0.58rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;opacity:0.65;display:block}
+@media(max-width:500px){.case-nav{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}.case-nav-center{grid-column:1/-1;order:3}}
+
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 0.5s ease,transform 0.5s ease}
 .revealed{opacity:1;transform:none}
 </style>
@@ -245,10 +269,65 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   </div>
 </div>
 
-<div class="back-bar">
-  <a href="women-abuse.html" class="back-btn">← Back to All Cases</a>
-  <a href="../index.html" class="back-btn">← CVK Home</a>
+<!-- GRAPHICAL TIMELINE -->
+<div class="section reveal">
+  <div class="section-label">Case Timeline</div>
+  <div class="gtl-wrap">
+    <div class="gtl-title">Key Events — Kallakurichi MLA Case</div>
+    <div class="gtl">
+      <div class="gtl-step">
+        <div class="gtl-dot"></div>
+        <div class="gtl-date">May 2026 — Elected</div>
+        <div class="gtl-desc">C. Arul Vignesh elected as TVK MLA from Kallakurichi constituency in Tamil Nadu assembly elections</div>
+      </div>
+      <div class="gtl-step">
+        <div class="gtl-dot"></div>
+        <div class="gtl-date">May–Nov 2026 — Alleged harassment begins</div>
+        <div class="gtl-desc">J. E. Padmaja (IAS), Kallakurichi District Collector, alleges repeated obscene messages, unwanted advances at public events, derogatory comments on her attire, and indecent behaviour at her official residence</div>
+      </div>
+      <div class="gtl-step">
+        <div class="gtl-dot"></div>
+        <div class="gtl-date">Nov 23, 2026 — Formal complaint</div>
+        <div class="gtl-desc">J. E. Padmaja files written complaint to Tamil Nadu Chief Secretary M. Sai Kumar under the PoSH Act</div>
+      </div>
+      <div class="gtl-step">
+        <div class="gtl-dot"></div>
+        <div class="gtl-date">Nov 24, 2026 — FIR</div>
+        <div class="gtl-desc">FIR registered at Kallakurichi All Women Police Station (AWPS) under BNS §75, §78, §79, §132 and Tamil Nadu PoSH Act</div>
+      </div>
+      <div class="gtl-step">
+        <div class="gtl-dot"></div>
+        <div class="gtl-date">Nov 25, 2026 — HC + NCW</div>
+        <div class="gtl-desc">Madras High Court questions government's delay in acting on the complaint · National Commission for Women takes suo moto cognisance</div>
+      </div>
+      <div class="gtl-step">
+        <div class="gtl-dot amber"></div>
+        <div class="gtl-date" style="color:var(--amber)">Nov 27, 2026 — Arrested</div>
+        <div class="gtl-desc">MLA Arul Vignesh arrested from his residence · Remanded to <strong>Cuddalore Central Prison</strong>, high-security cell</div>
+      </div>
+      <div class="gtl-step">
+        <div class="gtl-dot amber"></div>
+        <div class="gtl-date" style="color:var(--amber)">Dec 2026 — Ongoing</div>
+        <div class="gtl-desc">In judicial custody · Trial not completed as of Dec 1, 2026</div>
+      </div>
+    </div>
+  </div>
 </div>
+
+<!-- PREV / NEXT CASE NAV -->
+<nav class="case-nav" aria-label="Case navigation">
+  <a href="case-vembuli.html" class="case-nav-btn prev">
+    <span>←</span>
+    <span><span class="case-nav-label">Previous Case</span>Vembuli</span>
+  </a>
+  <div class="case-nav-center">
+    <a href="women-abuse.html">☰ All Cases</a>
+  </div>
+  <a href="case-thoothukudi.html" class="case-nav-btn next">
+    <span><span class="case-nav-label">Next Case</span>Thoothukudi</span>
+    <span>→</span>
+  </a>
+</nav>
 
 <script>
 const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('revealed');obs.unobserve(x.target)}}),{threshold:0.08});
